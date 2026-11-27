@@ -68,7 +68,7 @@ Actively strengthening my understanding of data structures, algorithms, and comp
 
 ## 📈 Contribution Activity
 
-![GitHub Contribution Activity](https://github-readme-activity-graph.vercel.app/graph?username=shrijadwivedi-web&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=c9d1d9&area=true&hide_border=true&custom_title=Contribution%20Activity)
+![GitHub Contribution Activity](https://raw.githubusercontent.com/shrijadwivedi-web/shrijadwivedi-web/output/contributions.svg)
 
 ---
 
